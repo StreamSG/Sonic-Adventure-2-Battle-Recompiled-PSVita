@@ -194,7 +194,7 @@ struct MemoryCard : Device {
 #endif
             }
         }
-        log("[card] save write failed at 0x%X (%zu bytes) on %s\n", lo, len, cardPath.c_str());
+        log("[card] save write failed at 0x%X (%u bytes) on %s\n", lo, unsigned(len), cardPath.c_str());
         return false;
     }
 
